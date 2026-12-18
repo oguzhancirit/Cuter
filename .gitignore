@@ -2,3 +2,9 @@
 __pycache__/
 *.pyc
 .tools/
+
+# Gizli anahtarlar asla commit edilmez
+.env
+.env.*
+!.env.example
+*.pem
